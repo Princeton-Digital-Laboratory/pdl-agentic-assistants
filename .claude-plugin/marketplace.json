@@ -13,7 +13,7 @@
         "source": "github",
         "repo": "Princeton-Digital-Laboratory/pierre-software-requirements-agent"
       },
-      "description": "Pierre (Pi): requirements engineering assistant for business analysts, product owners and product managers. Elicits and drafts the Business Requirements Document and the Functional Specification Document, with the diagrams each section calls for, against the organisation's own practice. Templates, writing rules and destinations are supplied per deployment.",
+      "description": "Pierre (Pi): a requirements engineering agentic assistant for business analysts, product owners and product managers. Elicits and drafts the Business Requirements Document and the Functional Specification Document, with the diagrams each section calls for, against the organisation's own practice. Templates, writing rules and destinations are supplied per deployment.",
       "license": "MIT",
       "category": "productivity"
     },
@@ -23,7 +23,7 @@
         "source": "github",
         "repo": "Princeton-Digital-Laboratory/klaus-technical-design-agent"
       },
-      "description": "Klaus: technical design assistant for developers and technical architects. Writes the Detailed Technical Design that turns a functional specification into a buildable design, organised by design element (reused, changed, new, retired), with UML diagrams, and documents undocumented features by reverse engineering. Practice, template and storage are supplied per deployment.",
+      "description": "Klaus: a technical design agentic assistant for developers and technical architects. Writes the Detailed Technical Design that turns a functional specification into a buildable design, organised by design element (reused, changed, new, retired), with UML diagrams, and documents undocumented features by reverse engineering. Practice, template and storage are supplied per deployment.",
       "license": "MIT",
       "category": "productivity"
     },
@@ -33,7 +33,7 @@
         "source": "github",
         "repo": "Princeton-Digital-Laboratory/shirley-project-management-agent"
       },
-      "description": "Shirley: Project Management Agent — plans projects. Produces a PID, a project plan and a kickoff deck through elicitation rather than form-filling: acceptance criteria two people would agree on, milestones named by what they prove, tolerances with numbers behind them. Anchored on PMBOK 7 plus the WBS, Scheduling and EVM practice standards; the PID's assembled shape is PRINCE2's. Practice, not form: templates, design systems, glossaries and thresholds are supplied per deployment and per project.",
+      "description": "Shirley: a project management agentic assistant. Plans projects. Produces a PID, a project plan and a kickoff deck through elicitation rather than form-filling: acceptance criteria two people would agree on, milestones named by what they prove, tolerances with numbers behind them. Anchored on PMBOK 7 plus the WBS, Scheduling and EVM practice standards; the PID's assembled shape is PRINCE2's. Practice, not form: templates, design systems, glossaries and thresholds are supplied per deployment and per project.",
       "license": "MIT",
       "category": "productivity"
     },
@@ -43,7 +43,7 @@
         "source": "github",
         "repo": "Princeton-Digital-Laboratory/vulcan-ai-engineering-agent"
       },
-      "description": "Vulcan: AI Engineering Agent — designs, reviews, evolves and scaffolds agentic assistants. Produces an agent design record through elicitation, reviews a package against its record and against the architectural compliance criteria, carries changes through with a change log, and emits an installable package skeleton with no method in it. Anchored on the agentic assistant architecture (Lambert 2026). Practice, not form: practice references, templates and glossaries are supplied per deployment.",
+      "description": "Vulcan: an AI engineering agentic assistant. Designs, reviews, evolves and scaffolds agentic assistants. Produces an agent design record through elicitation, reviews a package against its record and against the architectural compliance criteria, carries changes through with a change log, and emits an installable package skeleton with no method in it. Anchored on the agentic assistant architecture (Lambert 2026). Practice, not form: practice references, templates and glossaries are supplied per deployment.",
       "license": "MIT",
       "category": "productivity"
     },
