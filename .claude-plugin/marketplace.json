@@ -4,7 +4,7 @@
     "name": "Princeton Digital Laboratory"
   },
   "metadata": {
-    "description": "The Princeton Digital Laboratory agentic assistants for Specification Driven Development: one marketplace for all of them. Each agent is independent and installs on its own."
+    "description": "The Princeton Digital Laboratory agentic assistants, for Specification Driven Development and beyond: one marketplace for all of them. Each agent is independent and installs on its own."
   },
   "plugins": [
     {
@@ -44,6 +44,16 @@
         "repo": "Princeton-Digital-Laboratory/vulcan-ai-engineering-agent"
       },
       "description": "Vulcan: AI Engineering Agent — designs, reviews, evolves and scaffolds agentic assistants. Produces an agent design record through elicitation, reviews a package against its record and against the architectural compliance criteria, carries changes through with a change log, and emits an installable package skeleton with no method in it. Anchored on the agentic assistant architecture (Lambert 2026). Practice, not form: practice references, templates and glossaries are supplied per deployment.",
+      "license": "MIT",
+      "category": "productivity"
+    },
+    {
+      "name": "eddie-public-outreach-agent",
+      "source": {
+        "source": "github",
+        "repo": "Princeton-Digital-Laboratory/eddie-public-outreach-agent"
+      },
+      "description": "Ed: Public Outreach Agent. Helps researchers write articles that explain concepts and research to curious non-specialists: maps and drafts the piece, writes illustration prompts, checks facts, finds primary references, and keeps each domain's pipeline and cross-references current. Practice, voice and pipelines are supplied per deployment; the practitioner decides and publishes.",
       "license": "MIT",
       "category": "productivity"
     }
