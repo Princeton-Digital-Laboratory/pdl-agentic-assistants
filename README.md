@@ -2,7 +2,7 @@
 
 **Licence:** MIT, distributed by Princeton Digital Laboratory
 
-One plugin marketplace for the agentic assistants of the Princeton Digital Laboratory Agentic Assistant Program, the toolset that implements Specification Driven Development (SDD), and the agents that apply the same architecture beyond software development.
+One plugin marketplace for the agentic assistants of the Princeton Digital Laboratory Agentic Assistant Program, the toolset that implements Specification Driven Development (SDD), and the agentic assistants that apply the same architecture beyond software development.
 
 This repository holds the catalogue only. Each agent lives in its own repository, which is also a marketplace of its own, so an agent can be taken on its own as well as from here.
 
